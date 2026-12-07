@@ -75,6 +75,11 @@
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/umairaftab-dev/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.umair.umairaftab@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923451157264)
+
+- Email: m.umair.umairaftab@gmail.com
+- WhatsApp: +92 345 1157264
 
 <!-- Footer wave -->
 <p align="center">
